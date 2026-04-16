@@ -1,0 +1,7 @@
+*.tgz
+soccer-env/
+kafka/
+spark/
+checkpoints/
+outputs/
+jupyter.log
